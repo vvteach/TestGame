@@ -14,7 +14,7 @@ public class Tube {
     public Tube(int x, int y) {
         this.x = x;
         this.y = y;
-        tubeTexture = new Texture("tube.png");
+        tubeTexture = new Texture("tube.png"); // Это текстура трубы
         flippedTubeTexture = new Texture("tube_flipped.png");
         Random r = new Random();
         gapHeight = r.nextInt(250, 350);
