@@ -6,7 +6,7 @@ import com.badlogic.gdx.graphics.g2d.Batch;
 public class Bird {
 
     int x, y;
-    int width, height;
+    int width, height; // Это длина и ширина
 
     int speed;
     int jumpHeight;
